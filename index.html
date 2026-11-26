@@ -4,53 +4,75 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Nautes</title>
+
 	<link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
 
+
 	<header>
-		<img src="img/logo.png" alt="logo">
-		<p>Conectando os portos da Grécia</p>
+		<img  class="logo" src="img/logo.png" alt="logo">
 
 		<nav>	
 			<a href="#inicio">Início</a>
 			<a href="#problema">Problema</a>
 			<a href="#solucoes">Soluções</a>
 		</nav>
+	</header>
 
 		<section id="inicio">
-			<h2>O mar que une, agora informa.</h2>
+			<span>CONECTANDO OS PORTOS DA GRÉCIA</span>
+			<h1>O mar que une, agora informa.</h1>
 			<p>Descubra o NAUTES, a rede de comunicação e logística que conecta os portos da Grécia Antiga.</p>
 			<button id="botao">Conheça a solução</button>
 		</section>
 
-		<section id="problema">
-			<h2>O problema</h2>
-			<p>Na Grécia Antiga, a comunicação entre os portos era lenta e dependia de mensageiros em navios.</p>
-			<ul> 
-				<li>Comerciante sem informações sobre demandas</li>
-				<li>Avisos tardios sobre tempestades e perigos</li>
-				<li>Chegadas sem aviso e filas nos portos</li>
-			</ul>
-		</section>
+		<main>
+			<div class="titulo">
+				<h2>Uma nova era para a navegação</h2>
+				<p>Mais conexão. Um comércio mais forte</p>
+			</div>
 
-		<section id="solucao">
-			<h2>A solução</h2>
-			<p>NAUTES é uma rede de comunicação e logística entre os portos gregos:</p>
-			<ul>
-				<li>Mapa dos principais portos e rotas</li>
-				<li>informações sobre mercadorias e quantidades</li>
-				<li>Alertas sobre tempestades, piratas e bloqueios</li>
-				<li>Consulta de viagens e chegadas</li>
-			</ul>
-		</section>
-	</header>
+			<div class="conteudo">
 
-	<footer>
-		<h2>NAUTES</h2>	
-		<p>Mais conexão. Um comércio mais forte.</p>
-	</footer>
+				<section id="problema" class="bloco">
+					<span class="numero">|</span>
+					<h2>O Problema</h2>
+					<p>Na Grécia Antiga, a comunicação entre os portos era lenta e dependia de mensageiros em navios.</p>
+					<ul>
+						<li>Comerciantes sem informações sobre demandas</li>
+						<li>Avisos tardios sobre tempestade e perigos</li>
+						<li>Chegadas sem avisos e filas nos portos</li>
+					</ul>
+				</section>
+			
+			</div>
 
-	<script src="js/script.js"></script>
+
+			<section class="painel-alertas">
+				<h2>Comunicados Marítimos</h2>
+				<p>Consulte os principais avisos sobre a segurança das rotas comerciais</p>
+				<button id="botaoAlertas">Ver Alertas</button>
+
+				<div id="alertas">
+					<p>Tempestade previstas perto de Rodes</p>
+					<p>Piratas avistados no mar</p>
+					<p>Porto de Corinto no mar Egeu</p>
+					<p>Porto de Corinto com bloqueio parcial</p>
+				</div>
+			</section>
+
+		</main>
+
+
+		<footer>
+			<h2>NAUTES</h2>
+			<p>Mais conexão. Um comércio mais forte.</p>
+		</footer>
+
+
+		<script src="js/script.js"></script>
+	
 </body>
 </html>

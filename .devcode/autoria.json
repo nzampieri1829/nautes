@@ -1,0 +1,18 @@
+{
+	"versao": 1,
+	"arquivos": {
+		"index.html": {
+			"digitado": 1586,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		"css/style.css": {
+			"digitado": 738,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		}
+	},
+	"eventos": []
+}

@@ -2,13 +2,19 @@
 	"versao": 1,
 	"arquivos": {
 		"index.html": {
-			"digitado": 1586,
+			"digitado": 4325,
 			"recebidoAssinado": 0,
 			"quarentena": 0,
 			"liberadoProfessor": 0
 		},
 		"css/style.css": {
-			"digitado": 738,
+			"digitado": 7172,
+			"recebidoAssinado": 0,
+			"quarentena": 0,
+			"liberadoProfessor": 0
+		},
+		"js/script.js": {
+			"digitado": 2415,
 			"recebidoAssinado": 0,
 			"quarentena": 0,
 			"liberadoProfessor": 0

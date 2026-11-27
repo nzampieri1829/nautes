@@ -15,4 +15,22 @@ botaoAlertas.addEventListener("click", function(){
         alertas.style.display = "block";
         botaoAlertas.textContent = "Ocultar alertas";
     }
-})
+});
+
+
+var botaoProdutos = document.getElementById("botaoProdutos");
+var porto = document.getElementById("porto");
+var resultado = document.getElementById("resultado");
+
+botaoProdutos.addEventListener("click", function() {
+    var cidade = porto.value;
+
+    if(cidade == "atenas") {
+        resultado.textContent = "Azeite, cerâmica e vinho";
+    } else if(cidade == "corinto") {
+        resultado.textContent = "Trigo, tecidos e pão";
+    } else if(cidade == "rodes") {
+        resultado.textContent = "Mel, madeira e azeite";
+    }
+    
+});

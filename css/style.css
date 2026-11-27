@@ -182,6 +182,38 @@ button:hover{
     margin-top: 25px;
 }
 
+/* painel produtos */
+
+.painel-produtos{
+    margin-top: 40px;
+    padding: 30px;
+    background: #ebdfc9;
+    border: 4px double #b99a58;
+    text-align: center;
+}
+
+
+.painel-produtos h2{
+    color: #203b4b;
+    font-weight: normal;
+}
+
+select{
+    padding: 12px;
+    margin: 20px 10px;
+    background: #fff9ef;
+    border: 1px solid #b99a58;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #392b23;
+}
+
+#resultado{
+    margin-top: 15px;
+    color: #203b4b;
+    font-weight: bold;
+}
+
 /*rodape*/
 
 footer{
